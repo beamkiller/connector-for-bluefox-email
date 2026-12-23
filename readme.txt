@@ -4,7 +4,7 @@ Tags: newsletter, email marketing, woocommerce, double opt-in, transactional ema
 Requires at least: 6.7
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.1.0
+Stable tag: 1.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -163,6 +163,9 @@ Yes. All emails are designed in bluefox.email; the plugin passes data (for examp
 
 == Changelog ==
 
+= 1.2.0 =
+* New: product lists – buyers of chosen products join a bluefox list when the order is paid, without the newsletter checkbox. For products that are themselves emails, like an email course or a challenge: a bluefox automation on the list sends them. Set it on the Checkout tab, one product picker per list.
+
 = 1.1.0 =
 * New: bluefox setup on the General tab – check every list and, with one click, choose its double opt-in confirmation email and switch on double opt-in, the thank-you page redirect and your own preferences page.
 * New: First name and Last name on the signup form (Form tab), in the order of the site language or as you set it. bluefox gets firstName, lastName and the full name; the checkout sends the billing first and last name too. A newly created double opt-in email greets by first name (existing emails are not changed).
@@ -180,6 +183,9 @@ Yes. All emails are designed in bluefox.email; the plugin passes data (for examp
 * First public release.
 
 == Upgrade Notice ==
+
+= 1.2.0 =
+Product lists: buyers of chosen products join a bluefox list without the newsletter checkbox (Checkout tab). Settings are kept.
 
 = 1.1.0 =
 One-click bluefox setup, first and last name on the signup form, form fields matched by name, contact sync for big lists with a progress bar, billing fields and purchased product tags. Settings are kept.

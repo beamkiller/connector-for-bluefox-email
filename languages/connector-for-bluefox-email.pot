@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Connector for bluefox.email – Newsletter, Store Marketing and Transactional Emails 1.1.0\n"
+"Project-Id-Version: Connector for bluefox.email – Newsletter, Store Marketing and Transactional Emails 1.2.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/connector-for-bluefox-email\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -4834,4 +4834,20 @@ msgstr ""
 #: blocks/signup-form/block.json
 msgctxt "block keyword"
 msgid "form"
+msgstr ""
+
+#: admin/views/tab-checkout.php:69
+msgid "Product lists"
+msgstr ""
+
+#: admin/views/tab-checkout.php:72
+msgid "Load your lists on the General tab first (“Load lists”)."
+msgstr ""
+
+#: admin/views/tab-checkout.php:72
+msgid "Needs WooCommerce."
+msgstr ""
+
+#: admin/views/tab-checkout.php:89
+msgid "Buyers of the chosen products join the list when the order is paid, without the newsletter checkbox – for products that are themselves emails, like an email course or a challenge. Start the emails with a bluefox automation on that list. Use a list just for this product, with double opt-in off, and do not send newsletters to it. Variations count as their product. Someone who unsubscribed from the list is not added again."
 msgstr ""

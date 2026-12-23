@@ -29,6 +29,18 @@ The subscriber name is the billing first and last name (filter: `cfbe_checkout_s
 
 Tick **My Account → Also offer the checkbox on My Account → Account details**. Customers who tick it there are subscribed in the background with the `source-account` tag. This counts as a request by the address owner: an existing contact is updated at once and a paused one is made active again.
 
+## Product lists
+
+Some products are emails themselves: an email course, a 30-day challenge, a workshop with daily tasks. Their buyers should get those emails whether or not they ticked the newsletter checkbox.
+
+On the Checkout tab, **Product lists** has a product picker for every bluefox list. When an order with one of the chosen products is paid (processing or completed), the buyer is added to that list in a background job, with the billing name. Then a bluefox automation on that list (trigger: contact added) sends the emails.
+
+- Use a list just for this product, with double opt-in off, and don't send newsletters to it – these buyers never asked for a newsletter.
+- Variations count as their product.
+- Each order is handled once (`_cfbe_product_lists_done` holds the lists it was added to).
+- A buyer already on the list is left as is – someone who unsubscribed from it is not added again.
+- bluefox errors are retried (up to 4 attempts, 10 minutes apart) and logged on the Logs tab.
+
 ## Preview
 
 The Checkout tab shows a preview of the label with `{discount}` replaced by the coupon value.

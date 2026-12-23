@@ -122,6 +122,8 @@ final class Settings {
 					// Extra bluefox tags, comma separated (source-checkout is always added).
 					'tags'          => '',
 					'account_optin' => false,
+					// Product lists: list ID => product IDs; buyers join the list without the checkbox.
+					'product_lists' => array(),
 				);
 				break;
 			case 'popup':

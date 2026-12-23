@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.0
+
+- **New: [product lists](../features/checkout-opt-in.md#product-lists)** – on the [Checkout tab](../settings/checkout.md), pick products for a bluefox list and their buyers join that list when the order is paid (processing or completed), **without the newsletter checkbox**. Made for products that are themselves emails – an email course, a challenge, a workshop with daily tasks: a bluefox automation on the list (trigger: contact added) sends them. Each order is handled once, variations count as their product, and a buyer already on the list – also one who unsubscribed – is left as is. Runs in the background with retries; the order never waits for bluefox.
+- **[AI agent access](../features/ai-agent-access.md):** the `checkout` area of `cfbe/get-settings` / `cfbe/update-settings` includes `product_lists` (list ID → product IDs).
+
 ## 1.1.0
 
 Released 2026-11-25.

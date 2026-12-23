@@ -4829,3 +4829,19 @@ msgstr "e-mail"
 msgctxt "block keyword"
 msgid "form"
 msgstr "űrlap"
+
+#: admin/views/tab-checkout.php:69
+msgid "Product lists"
+msgstr "Terméklisták"
+
+#: admin/views/tab-checkout.php:72
+msgid "Load your lists on the General tab first (“Load lists”)."
+msgstr "Előbb töltsd be a listáidat az Általános fülön („Listák betöltése”)."
+
+#: admin/views/tab-checkout.php:72
+msgid "Needs WooCommerce."
+msgstr "WooCommerce szükséges hozzá."
+
+#: admin/views/tab-checkout.php:89
+msgid "Buyers of the chosen products join the list when the order is paid, without the newsletter checkbox – for products that are themselves emails, like an email course or a challenge. Start the emails with a bluefox automation on that list. Use a list just for this product, with double opt-in off, and do not send newsletters to it. Variations count as their product. Someone who unsubscribed from the list is not added again."
+msgstr "A kiválasztott termékek vásárlói a rendelés kifizetésekor felkerülnek a listára, a hírlevél jelölőnégyzet nélkül – olyan termékekhez, amelyek maguk is e-mailek, például egy e-mail kurzus vagy egy kihívás. Az e-maileket egy bluefox automatizmus küldje ezen a listán. Használj csak ehhez a termékhez tartozó listát, kikapcsolt dupla megerősítéssel (double opt-in), és ne küldj rá hírlevelet. A változatok a termékükhöz számítanak. Aki leiratkozott a listáról, az nem kerül vissza rá."

@@ -268,6 +268,7 @@ final class Plugin {
 		}
 		if ( Modules::enabled( 'checkout' ) ) {
 			( new Checkout_Optin( $this->subscription, $this->jobs, $this->repository, $this->logger ) )->register();
+			( new Product_Lists( $this->client, $this->jobs, $this->logger ) )->register();
 		}
 
 		foreach ( self::FEATURE_MODULES as $slug => $class ) {
